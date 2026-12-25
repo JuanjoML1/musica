@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Juanjo</title>
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+
+    <body>
+
+        <button id="btn-theme" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro/oscuro">🌙</button>
+
+        <h1>Juanjo</h1>
+
+        <!-- Un botón por página. Para añadir otro, copia un bloque <a>...</a> -->
+        <main>
+
+            <a class="boton" href="https://juanjoml1.github.io/cantoralNSB/">
+                <span class="dibujo blanco"><img src="img/cantoral.png" alt=""></span>
+                <span class="nombre">Cantoral NSB</span>
+            </a>
+
+            <a class="boton" href="https://juanjoml1.github.io/alma/">
+                <span class="dibujo negro"><img src="img/alma.jpg" alt=""></span>
+                <span class="nombre">ALMA</span>
+            </a>
+
+            <a class="boton" href="https://juanjoml1.github.io/acordes/">
+                <span class="dibujo">
+                    <!-- Diagrama de Do mayor -->
+                    <svg viewBox="0 0 200 160" aria-hidden="true">
+                        <g stroke="currentColor" stroke-width="2">
+                            <path d="M50 30V146M70 30V146M90 30V146M110 30V146M130 30V146M150 30V146"/>
+                            <path d="M49 68H151M49 107H151M49 146H151"/>
+                            <path d="M48 30H152" stroke-width="7"/>
+                        </g>
+                        <g fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M46 10l8 8m0-8l-8 8"/>
+                            <circle cx="110" cy="14" r="4.5"/>
+                            <circle cx="150" cy="14" r="4.5"/>
+                        </g>
+                        <g class="acento">
+                            <circle cx="130" cy="49" r="9"/>
+                            <circle cx="90" cy="88" r="9"/>
+                            <circle cx="70" cy="127" r="9"/>
+                        </g>
+                    </svg>
+                </span>
+                <span class="nombre">Acordes</span>
+            </a>
+
+            <a class="boton" href="https://juanjoml1.github.io/alma/">
+                <span class="dibujo foto"><img src="img/bateria.jpg" alt=""></span>
+                <span class="nombre">Batería</span>
+            </a>
+
+            <a class="boton" href="https://juanjoml1.github.io/teoria_musical/">
+                <span class="dibujo">
+                    <!-- Pentagrama con el arpegio Mi-Sol-Si-Re -->
+                    <svg viewBox="0 0 200 160" aria-hidden="true">
+                        <path d="M10 48H190M10 66H190M10 84H190M10 102H190M10 120H190" stroke="currentColor" stroke-width="2"/>
+                        <g class="acento">
+                            <g transform="translate(40 120)"><ellipse rx="11.5" ry="8" transform="rotate(-20)"/><path d="M9 -3h3v-56h-3z"/></g>
+                            <g transform="translate(78 102)"><ellipse rx="11.5" ry="8" transform="rotate(-20)"/><path d="M9 -3h3v-56h-3z"/></g>
+                            <g transform="translate(118 84)"><ellipse rx="11.5" ry="8" transform="rotate(-20)"/><path d="M-12 3h3v56h-3z"/></g>
+                            <g transform="translate(158 66)"><ellipse rx="11.5" ry="8" transform="rotate(-20)"/><path d="M-12 3h3v56h-3z"/></g>
+                        </g>
+                    </svg>
+                </span>
+                <span class="nombre">Teoría musical</span>
+            </a>
+
+        </main>
+
+        <script src="tema.js"></script>
+    </body>
+
+</html>
